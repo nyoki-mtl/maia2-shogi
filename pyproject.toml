@@ -1,6 +1,6 @@
 [project]
 name = "maia2-shogi"
-version = "0.1.0"
+version = "0.2.0"
 description = "A set of tools for inference of Maia-2 Shogi"
 license = "MIT"
 readme = "README.md"
