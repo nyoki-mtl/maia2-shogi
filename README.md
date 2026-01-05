@@ -19,7 +19,7 @@ uv sync
 ## モデルのダウンロード
 
 学習済みONNXモデルは[Releases](https://github.com/nyoki-mtl/maia2-shogi/releases)からダウンロードしてください。
-最新の`v0.2.0`では `epoch-160` で学習した `model.onnx` を同梱しています。
+最新の`v0.2.1`では `epoch-160` で学習した `model.onnx` を同梱しています。
 
 ## クイックスタート
 

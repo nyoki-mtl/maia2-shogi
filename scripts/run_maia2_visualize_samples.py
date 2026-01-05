@@ -184,7 +184,8 @@ def predict_position_multi_ratings(
         masked_logits[legal_mask < 0.5] = -1e4
         policy_probs = softmax_probabilities(masked_logits)
 
-        value_prob = float(1.0 / (1.0 + np.exp(-value_logit)))
+        # ONNX側でsigmoid済みのため、そのまま確率として扱う
+        value_prob = value_logit
 
         predictions.append(
             RatingPrediction(

@@ -162,7 +162,8 @@ def main() -> None:
         line = f" #{rank}: {move_text} ({prob:.6f})"
         print(line)
 
-    value_prob = float(1.0 / (1.0 + np.exp(-value_logit)))
+    # ONNX側でsigmoid済みのため、そのまま確率として扱う
+    value_prob = value_logit
     print()
     print(f"Value : {value_prob:.6f}")
 
