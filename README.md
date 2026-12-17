@@ -1,5 +1,8 @@
 # Maia-2 Shogi
 
+> [!NOTE]
+> 将棋で人間の指し手を予測するには、後継プロジェクトの [shogi-human-policy](https://github.com/nyoki-mtl/shogi-human-policy) をお使いください。
+
 Maia-2 ([arxiv](https://arxiv.org/abs/2409.20553), [github](https://github.com/CSSLab/maia2))の将棋バージョン
 
 学習データには将棋倶楽部２４のR800~R2800までの棋譜、計5億局面を使用しています。
